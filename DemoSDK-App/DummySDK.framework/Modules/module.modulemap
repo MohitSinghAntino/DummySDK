@@ -1,0 +1,6 @@
+framework module DummySDK {
+  umbrella header "DummySDK.h"
+  export *
+
+  module * { export * }
+}
